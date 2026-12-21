@@ -1,11 +1,11 @@
 {
   "github": {
-    "followers": 444,
-    "publicRepos": 118,
+    "followers": 445,
+    "publicRepos": 120,
     "stars": {
-      "vivari": 127,
+      "vivari": 132,
       "react-native-video-trim": 177,
-      "react-native-loader-kit": 239,
+      "react-native-loader-kit": 240,
       "react-native-shared-hero": 38,
       "react-native-signature-ink": 37,
       "react-native-waveform-player": 26,
@@ -23,30 +23,30 @@
   },
   "npm": {
     "period": "last-month",
-    "start": "2026-11-14",
-    "end": "2026-12-13",
+    "start": "2026-11-20",
+    "end": "2026-12-19",
     "downloads": {
-      "node-scp": 189088,
-      "react-native-video-trim": 168817,
-      "react-native-loader-kit": 17494,
-      "react-native-shared-hero": 428,
-      "react-native-signature-ink": 3898,
-      "react-native-waveform-player": 1616,
-      "react-native-waveform-recorder": 3357,
-      "react-native-pointer-location": 2099,
-      "react-native-zalo-kit": 941,
-      "react-native-textflow": 44,
-      "react-native-new-feature": 55,
-      "react-native-tooltipster": 40,
-      "react-native-motion-splash": 49,
-      "vivari": 37,
-      "socket.io-mesh-adapter": 147
+      "node-scp": 186064,
+      "react-native-video-trim": 186045,
+      "react-native-loader-kit": 19912,
+      "react-native-shared-hero": 422,
+      "react-native-signature-ink": 4278,
+      "react-native-waveform-player": 1593,
+      "react-native-waveform-recorder": 3779,
+      "react-native-pointer-location": 1895,
+      "react-native-zalo-kit": 1185,
+      "react-native-textflow": 57,
+      "react-native-new-feature": 100,
+      "react-native-tooltipster": 61,
+      "react-native-motion-splash": 77,
+      "vivari": 45,
+      "socket.io-mesh-adapter": 175
     }
   },
   "viblo": {
     "posts": 88,
-    "views": 1048029,
-    "followers": 2916,
+    "views": 1048363,
+    "followers": 2917,
     "claps": 5378,
     "latest": "2025-04-12",
     "featured": [
@@ -55,7 +55,7 @@
         "title": "Con đường mình trở thành Software Engineer ở Singapore",
         "url": "https://viblo.asia/p/con-duong-minh-tro-thanh-software-engineer-o-singapore-bJzKmaoDK9N",
         "claps": 234,
-        "views": 16453,
+        "views": 16466,
         "published": "2021-01-03"
       },
       {
@@ -63,7 +63,7 @@
         "title": "Trải nghiệm phỏng vấn Software Engineer của mình tại TikTok Singapore",
         "url": "https://viblo.asia/p/trai-nghiem-phong-van-software-engineer-cua-minh-tai-tiktok-singapore-aAY4q2zKJPw",
         "claps": 178,
-        "views": 12142,
+        "views": 12147,
         "published": "2024-02-15"
       },
       {
@@ -71,7 +71,7 @@
         "title": "Nhập môn CICD với Gitlab",
         "url": "https://viblo.asia/p/nhap-mon-cicd-voi-gitlab-07LKX9WPZV4",
         "claps": 195,
-        "views": 62250,
+        "views": 62270,
         "published": "2020-07-31"
       },
       {
@@ -79,7 +79,7 @@
         "title": "Dockerize ứng dụng NodeJS",
         "url": "https://viblo.asia/p/dockerize-ung-dung-nodejs-RnB5pxEG5PG",
         "claps": 258,
-        "views": 36587,
+        "views": 36593,
         "published": "2019-12-20"
       },
       {
@@ -87,10 +87,10 @@
         "title": "Nâng cao chất lượng code và hiệu quả làm việc nhóm với Husky, Lint-Staged, CommitLint",
         "url": "https://viblo.asia/p/nang-cao-chat-luong-code-va-hieu-qua-lam-viec-nhom-voi-husky-lint-staged-commitlint-4dbZNnMnZYM",
         "claps": 168,
-        "views": 37394,
+        "views": 37402,
         "published": "2020-10-11"
       }
     ]
   },
-  "asOf": "2026-12-14"
+  "asOf": "2026-12-21"
 }
